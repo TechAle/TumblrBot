@@ -1,18 +1,19 @@
 ---
 name: Tumblr Bot
 tagline: Un blog che si aggiorna da solo
-description: Bot in Python che pilota Tumblr con Selenium, con login su più account, post da un archivio di citazioni, like e reblog per tag e orari programmati. Credenziali cifrate e log di ogni operazione.
-highlight: Selenium, multi-account, cifratura
+description: Bot Python con Selenium, login multi-account, post da un archivio di citazioni, like e reblog per tag, orari programmati e credenziali cifrate con Fernet. Il mio primo progetto grande, 900 righe.
+highlight: Selenium · multi-account · Fernet
 stack:
-  - Python
-  - Selenium
-languages: [Python]
+  linguaggi: [Python]
+  automazione: [Selenium]
 types: [tool, automation]
 priority: 5
 status: finished
 start_date: 2019-08
 end_date: 2020-10
 ---
+
+Un bot che tiene vivo un blog Tumblr da solo, tra citazioni, like, reblog e orari programmati.
 
 ## Contesto
 
@@ -49,7 +50,7 @@ I dati stanno in `Data/`: le credenziali e le informazioni personali sono cifrat
 
 ## Stato e limiti
 
-Progetto concluso e non più mantenuto: Tumblr è cambiato, e un'automazione basata sull'interfaccia invecchia in fretta.
+Progetto concluso: Tumblr è cambiato, e un'automazione basata sull'interfaccia invecchia in fretta.
 
 L'architettura non è ottimale, e con il senno di poi è la cosa più evidente: un file unico da novecento righe, con classi annidate e responsabilità mescolate. È uno dei miei primi progetti, e si vede; oggi lo dividerei in moduli e separerei l'automazione del browser dalla logica del blog.
 
